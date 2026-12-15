@@ -21,7 +21,7 @@ Adres wypisze konsola. JSON jest pod /products.
 Strona: http://localhost:18080
 
 W kontenerze aplikacja nadal slucha na porcie 8080.
-Na komputerze wystawiamy ja jako 18080, zeby nie kolidowala z innymi projektami na 8080.
+Na komputerze wystawiamy ja jako 18080, zeby nie kolidowala z innymi lokalnymi projektami na porcie 8080 (na przyklad citybiker).
 
 ## Azure
 
