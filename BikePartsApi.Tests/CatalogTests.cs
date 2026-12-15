@@ -44,3 +44,4 @@ public class CatalogTests
         Assert.Null(product);
     }
 }
+
